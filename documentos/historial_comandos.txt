@@ -1,0 +1,30 @@
+  213  ls
+  214  mkdir documentos
+  215  ls
+  216  mkdir logs
+  217  cd documentos
+  218  nano info_usuario.txt
+  219  nano
+  220  nano info_usuario.txt
+  221  echo "----- Comando whoami -----" >> info_usuario.txt
+  222  whoami >> info_usuario.txt
+  223  echo "----- Comando whoami -----" >> info_usuario.txt
+  224  echo "----- Archivos en mi HOME (ls ~) -----" >> info_usuario.txt
+  225  ls ~ >> info_usuario.txt
+  226  cat info_usuario.txt
+  227  echo "----- Comando whoami -----" >> info_usuario.txt
+  228  whoami >> info_usuario.txt
+  229  echo "----- Archivos en mi HOME (ls ~) -----" >> info_usuario.txt
+  230  ls ~ >> info_usuario.txt
+  231  cat info_usuario.txt
+  232  clear
+  233  cat info_usuario.txt
+  234  clear
+  235  cp info_usuario.txt info_usuario_copia.txt
+  236  nano info_usuario_copia.txt
+  237  ls -l info_usuario_copia.txt
+  238   chmod 600 info_usuario_copia.txt
+  239  ls -l info_usuario_copia.txt
+  240  cp info_usuario_copia.txt ../respaldo/
+  241  ls ../respaldo
+  242  history | tail -n 30 > historial_comandos.txt

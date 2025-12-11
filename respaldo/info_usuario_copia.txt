@@ -1,0 +1,51 @@
+Diego Alan Arguelles Hernandez
+Lcc_icc_02
+11/12/2025
+Ciencias Computacionales
+----- Comando whoami -----
+lcc_icc_02
+----- Comando whoami -----
+----- Archivos en mi HOME (ls ~) -----
+archivos
+DirCompartido02
+ejercicio2
+ejercicio3
+ejercicio_5
+ejercicio_5.tar
+extraordinario_intro
+ls
+nanonotas.txt
+nano.txt
+nano.txtnotas.txt
+notas.txt
+nuevo.txt
+prueba
+respaldos
+respaldo.sh
+respaldo.sh.save
+----- Comando whoami -----
+lcc_icc_02
+----- Archivos en mi HOME (ls ~) -----
+archivos
+DirCompartido02
+ejercicio2
+ejercicio3
+ejercicio_5
+ejercicio_5.tar
+extraordinario_intro
+ls
+nanonotas.txt
+nano.txt
+nano.txtnotas.txt
+notas.txt
+nuevo.txt
+prueba
+respaldos
+respaldo.sh
+respaldo.sh.save
+
+---- Comandos útiles ----
+1 ls  Lista archivos y carpetas del directorio actual.
+2 cd  Cambia de directorio.
+3 pwd Muestra la ruta completa del directorio actual.
+
